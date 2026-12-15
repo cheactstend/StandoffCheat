@@ -25,8 +25,8 @@ permissions:
 
 jobs:
   build:
-    # macos-14 retired 2026-11-02; use macos-15 (arm64 M1 class).
-    runs-on: macos-15
+    # arm64 pool often hits capacity; Intel image cross-builds iOS arm64 via Xcode.
+    runs-on: macos-15-intel
     timeout-minutes: 120
     steps:
       - name: Checkout
