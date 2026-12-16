@@ -25,8 +25,8 @@ permissions:
 
 jobs:
   build:
-    # Prefer macos-latest when macos-15-intel hosted pool is saturated (runner acquisition timeouts).
-    runs-on: macos-latest
+    # Rotate runner labels when a hosted macOS pool fails acquisition (see repo commit history).
+    runs-on: macos-15
     timeout-minutes: 120
     steps:
       - name: Checkout
